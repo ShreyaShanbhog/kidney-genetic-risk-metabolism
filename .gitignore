@@ -1,0 +1,51 @@
+# Research data
+*.h5ad
+*.h5
+*.rds
+*.RData
+*.RDS
+*.mtx
+*.mtx.gz
+*.tsv
+*.csv
+*.parquet
+*.pkl
+*.npz
+
+# Metadata and identifiers
+*metadata*
+*participant*
+*cell_ids*
+
+# COMPASS output
+COMPASS_output*/
+COMPASS_temp*/
+reactions.tsv
+model.json.gz
+
+# HPC logs
+*.out
+*.err
+*.log
+
+# Python cache
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Environments and credentials
+.env
+.venv/
+venv/
+*.key
+*.pem
+
+# Temporary files
+.DS_Store
+*.swp
+
+# Allow analysis scripts
+!*.py
+!*.R
+!*.sbatch
+!*.sh
